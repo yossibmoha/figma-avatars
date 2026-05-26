@@ -5,7 +5,30 @@ A drop-in set of avatars exported from the [Avatars Figma file](https://www.figm
 - **297** unique avatars across **26** groups
 - **PNG** (artist source, typically 1024×1024 or 500×500) and a thin **SVG** wrapper for each
 - Categorized by **shapes** (circle / square / pop-out), **people**, **profession**, **themed**, and **characters**
+- Every avatar tagged with a **`kind`** (`person` / `animal` / `character`) and, where applicable, a **`subject`** (`cat`, `dog`, `bird`, `astronaut`, `police`, etc.)
 - Machine-readable [`manifest.json`](./manifest.json) maps every avatar to its file path, dimensions, Figma node IDs, and available render sizes
+
+## What's actually in the shape groups
+
+The three shape groups (Pop-out / Square / Circle) all share the same 1..77 numbering — same identity per number, different framing. Of the 77:
+
+- **#01 – #66 are people**: 66 stylized 3D portraits intentionally varied across age, ethnicity (Black, White, East Asian, South Asian, Middle Eastern), hairstyle (curly, braids, blonde, rainbow, pink, blue, etc.), and accessories (hijab, turban, keffiyeh, beanie, cap, glasses, VR goggles, beard).
+- **#67 – #77 are animals**: cats (#67, #69, #73, #74), dogs (#68, #72), goat (#70), birds (#71, #76), sheep (#75), and a rooster (#77). #68 and #69 even wear glasses.
+
+The non-shape groups are straightforwardly themed: **people/** (Male, Female, Kids), **profession/** (Police, Doctor, Firefighter), **themed/** (Cosmic astronauts, Royal, Cat, Gold, two Kitty variants), and **characters/** (Will Smith, Tom Cruise, Batman, Mask, James McAvoy, Spiderman, Deadpool, Agent 47, Tyrion Lannister, Lama, SubZero).
+
+Filter examples:
+
+```ts
+// just the human avatars
+const humans = manifest.avatars.filter(a => a.kind === "person");
+
+// just the cat avatars (shape #67/69/73/74 + themed cat/kitty groups)
+const cats = manifest.avatars.filter(a => a.subject === "cat");
+
+// every animal avatar regardless of group
+const animals = manifest.avatars.filter(a => a.kind === "animal");
+```
 
 ## Folder layout
 

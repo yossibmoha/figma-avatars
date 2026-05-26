@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -16,6 +17,12 @@ from pathlib import Path
 def main(fills_path: str, out_path: str) -> None:
     src = json.loads(Path(fills_path).read_text())
     repo_root = Path(out_path).parent
+
+    # Optional manual kind/subject tags for the shape avatars.
+    shape_kinds_path = Path(__file__).parent / "shape_kinds.json"
+    shape_kinds = {}
+    if shape_kinds_path.exists():
+        shape_kinds = json.loads(shape_kinds_path.read_text()).get("kinds", {})
 
     # Collapse size-variants: many Figma symbols (e.g. Male Option=1 at 1024/512/256)
     # share an imageRef and slug, so they map to one file on disk. Merge them
@@ -55,11 +62,52 @@ def main(fills_path: str, out_path: str) -> None:
         entry["figma_ids"] = ids
         if sizes:
             entry["render_sizes"] = sizes
+
+        # Annotate shape avatars with their content type (person/animal/etc.).
+        if entry["category"] == "shapes":
+            num_match = re.search(r"-(\d+)$", entry["slug"])
+            if num_match:
+                tag = shape_kinds.get(str(int(num_match.group(1))))
+                if tag:
+                    entry["kind"] = tag.get("kind")
+                    if tag.get("subject"):
+                        entry["subject"] = tag["subject"]
+                    if tag.get("notes"):
+                        entry["notes"] = tag["notes"]
+        else:
+            # Category gives us enough: people/profession groups -> person,
+            # themed/characters -> themed character.
+            cat = entry["category"]
+            if cat == "people":
+                entry["kind"] = "person"
+            elif cat == "profession":
+                entry["kind"] = "person"
+                entry["subject"] = entry["group_slug"]
+            elif cat == "themed":
+                # Map themed groups to a meaningful subject.
+                themed_subjects = {
+                    "cosmic": "astronaut",
+                    "royal": "royal",
+                    "kitty-red": "cat",
+                    "kitty-cute": "cat",
+                    "gold": "royal",
+                    "cat": "cat",
+                }
+                subj = themed_subjects.get(entry["group_slug"])
+                entry["kind"] = "animal" if subj == "cat" else "character"
+                if subj:
+                    entry["subject"] = subj
+            elif cat == "characters":
+                entry["kind"] = "character"
+                entry["subject"] = entry["group_slug"]
+
         # Drop nulls so consumers can `if (a.path_png)` safely
         entry = {k: v for k, v in entry.items() if v is not None}
         avatars.append(entry)
 
     groups = Counter(a["group_slug"] for a in avatars)
+    kinds = Counter(a.get("kind", "unspecified") for a in avatars)
+    subjects = Counter(a.get("subject") for a in avatars if a.get("subject"))
     manifest = {
         "file_key": "bEerzIwtc21W9KDmZmQWSK",
         "figma_url": "https://www.figma.com/design/bEerzIwtc21W9KDmZmQWSK/Avatars",
@@ -68,6 +116,8 @@ def main(fills_path: str, out_path: str) -> None:
         "with_png": sum(1 for a in avatars if a.get("path_png")),
         "with_svg": sum(1 for a in avatars if a.get("path_svg")),
         "groups": dict(sorted(groups.items())),
+        "kinds": dict(sorted(kinds.items())),
+        "subjects": dict(sorted(subjects.items())),
         "avatars": avatars,
     }
     Path(out_path).write_text(json.dumps(manifest, indent=2))

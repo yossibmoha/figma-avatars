@@ -63,8 +63,8 @@ def slugify_avatar(group_slug: str, name: str, seq: int) -> tuple[str, int | Non
     and let consumers resize in CSS.
     """
     n = name.strip()
-    # Pop-out/Square/Circle: 'Avatar=12' or just '12'
-    m = re.match(r'^(?:Avatar=)?(\d+)$', n)
+    # Pop-out/Square/Circle: 'Avatar=12', 'Avatar=Avatar12' (Figma artist quirk), or just '12'
+    m = re.match(r'^(?:Avatar=)?(?:Avatar)?(\d+)$', n)
     if m:
         return f"{group_slug}-{int(m.group(1)):02d}", None
     # Multi-size people/themed/character: 'Options=1, Size=1024x1024' (also accepts 'Option=')

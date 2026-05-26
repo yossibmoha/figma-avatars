@@ -8,6 +8,7 @@ __pycache__/
 *.log
 /_sample/
 /.trash/
+/_analysis/
 
 # Working manifests (committed: manifest.json only)
 /avatars.json

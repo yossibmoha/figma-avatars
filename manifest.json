@@ -1,7 +1,7 @@
 {
   "file_key": "bEerzIwtc21W9KDmZmQWSK",
   "figma_url": "https://www.figma.com/design/bEerzIwtc21W9KDmZmQWSK/Avatars",
-  "exported_at": "2026-05-24T12:15:12Z",
+  "exported_at": "2026-05-26T07:40:57Z",
   "count": 297,
   "with_png": 297,
   "with_svg": 297,
@@ -33,6 +33,35 @@
     "tyrion-lannister": 1,
     "will-smith": 1
   },
+  "kinds": {
+    "animal": 41,
+    "character": 20,
+    "person": 236
+  },
+  "subjects": {
+    "agent-47": 1,
+    "astronaut": 4,
+    "batman": 1,
+    "bird": 6,
+    "cat": 20,
+    "chicken": 3,
+    "deadpool": 1,
+    "doctor": 2,
+    "dog": 6,
+    "firefighter": 2,
+    "goat": 3,
+    "james-mcavoy": 1,
+    "lama": 1,
+    "mask": 1,
+    "police": 3,
+    "royal": 5,
+    "sheep": 3,
+    "spiderman": 1,
+    "subzero": 1,
+    "tom-cruise": 1,
+    "tyrion-lannister": 1,
+    "will-smith": 1
+  },
   "avatars": [
     {
       "id": "2002:1171",
@@ -47,7 +76,9 @@
       "path_svg": "shapes/popout/svg/popout-01.svg",
       "figma_ids": [
         "2002:1171"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, dark hair"
     },
     {
       "id": "2002:1173",
@@ -62,7 +93,9 @@
       "path_svg": "shapes/popout/svg/popout-02.svg",
       "figma_ids": [
         "2002:1173"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, afro"
     },
     {
       "id": "2002:1175",
@@ -77,7 +110,9 @@
       "path_svg": "shapes/popout/svg/popout-03.svg",
       "figma_ids": [
         "2002:1175"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, brown hair"
     },
     {
       "id": "2002:1177",
@@ -92,7 +127,9 @@
       "path_svg": "shapes/popout/svg/popout-04.svg",
       "figma_ids": [
         "2002:1177"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, hijab"
     },
     {
       "id": "2002:1179",
@@ -107,7 +144,9 @@
       "path_svg": "shapes/popout/svg/popout-05.svg",
       "figma_ids": [
         "2002:1179"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, red hair"
     },
     {
       "id": "2002:1181",
@@ -122,7 +161,9 @@
       "path_svg": "shapes/popout/svg/popout-06.svg",
       "figma_ids": [
         "2002:1181"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair with purple streak"
     },
     {
       "id": "2002:1183",
@@ -137,7 +178,9 @@
       "path_svg": "shapes/popout/svg/popout-07.svg",
       "figma_ids": [
         "2002:1183"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1185",
@@ -152,7 +195,9 @@
       "path_svg": "shapes/popout/svg/popout-08.svg",
       "figma_ids": [
         "2002:1185"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man"
     },
     {
       "id": "2002:1187",
@@ -167,7 +212,9 @@
       "path_svg": "shapes/popout/svg/popout-09.svg",
       "figma_ids": [
         "2002:1187"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1189",
@@ -182,7 +229,9 @@
       "path_svg": "shapes/popout/svg/popout-10.svg",
       "figma_ids": [
         "2002:1189"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, curly hair"
     },
     {
       "id": "2002:1191",
@@ -197,7 +246,9 @@
       "path_svg": "shapes/popout/svg/popout-11.svg",
       "figma_ids": [
         "2002:1191"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man"
     },
     {
       "id": "2002:1193",
@@ -212,7 +263,9 @@
       "path_svg": "shapes/popout/svg/popout-12.svg",
       "figma_ids": [
         "2002:1193"
-      ]
+      ],
+      "kind": "person",
+      "notes": "East Asian man"
     },
     {
       "id": "2002:1195",
@@ -227,7 +280,9 @@
       "path_svg": "shapes/popout/svg/popout-13.svg",
       "figma_ids": [
         "2002:1195"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1197",
@@ -242,7 +297,9 @@
       "path_svg": "shapes/popout/svg/popout-14.svg",
       "figma_ids": [
         "2002:1197"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1199",
@@ -257,7 +314,9 @@
       "path_svg": "shapes/popout/svg/popout-15.svg",
       "figma_ids": [
         "2002:1199"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, long hair"
     },
     {
       "id": "2002:1201",
@@ -272,7 +331,9 @@
       "path_svg": "shapes/popout/svg/popout-16.svg",
       "figma_ids": [
         "2002:1201"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids, VR/AR goggles"
     },
     {
       "id": "2002:1203",
@@ -287,7 +348,9 @@
       "path_svg": "shapes/popout/svg/popout-17.svg",
       "figma_ids": [
         "2002:1203"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1205",
@@ -302,7 +365,9 @@
       "path_svg": "shapes/popout/svg/popout-18.svg",
       "figma_ids": [
         "2002:1205"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blonde bob"
     },
     {
       "id": "2002:1207",
@@ -317,7 +382,9 @@
       "path_svg": "shapes/popout/svg/popout-19.svg",
       "figma_ids": [
         "2002:1207"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beard"
     },
     {
       "id": "2002:1209",
@@ -332,7 +399,9 @@
       "path_svg": "shapes/popout/svg/popout-20.svg",
       "figma_ids": [
         "2002:1209"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1211",
@@ -347,7 +416,9 @@
       "path_svg": "shapes/popout/svg/popout-21.svg",
       "figma_ids": [
         "2002:1211"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids"
     },
     {
       "id": "2002:1213",
@@ -362,7 +433,9 @@
       "path_svg": "shapes/popout/svg/popout-22.svg",
       "figma_ids": [
         "2002:1213"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1215",
@@ -377,7 +450,9 @@
       "path_svg": "shapes/popout/svg/popout-23.svg",
       "figma_ids": [
         "2002:1215"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1217",
@@ -392,7 +467,9 @@
       "path_svg": "shapes/popout/svg/popout-24.svg",
       "figma_ids": [
         "2002:1217"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man, cap"
     },
     {
       "id": "2002:1219",
@@ -407,7 +484,9 @@
       "path_svg": "shapes/popout/svg/popout-25.svg",
       "figma_ids": [
         "2002:1219"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1221",
@@ -422,7 +501,9 @@
       "path_svg": "shapes/popout/svg/popout-26.svg",
       "figma_ids": [
         "2002:1221"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1223",
@@ -437,7 +518,9 @@
       "path_svg": "shapes/popout/svg/popout-27.svg",
       "figma_ids": [
         "2002:1223"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, headset"
     },
     {
       "id": "2002:1225",
@@ -452,7 +535,9 @@
       "path_svg": "shapes/popout/svg/popout-28.svg",
       "figma_ids": [
         "2002:1225"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1227",
@@ -467,7 +552,9 @@
       "path_svg": "shapes/popout/svg/popout-29.svg",
       "figma_ids": [
         "2002:1227"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, slight beard"
     },
     {
       "id": "2002:1229",
@@ -482,7 +569,9 @@
       "path_svg": "shapes/popout/svg/popout-30.svg",
       "figma_ids": [
         "2002:1229"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1231",
@@ -497,7 +586,9 @@
       "path_svg": "shapes/popout/svg/popout-31.svg",
       "figma_ids": [
         "2002:1231"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray beard"
     },
     {
       "id": "2002:1233",
@@ -512,7 +603,9 @@
       "path_svg": "shapes/popout/svg/popout-32.svg",
       "figma_ids": [
         "2002:1233"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, red curly hair"
     },
     {
       "id": "2002:1235",
@@ -527,7 +620,9 @@
       "path_svg": "shapes/popout/svg/popout-33.svg",
       "figma_ids": [
         "2002:1235"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man with glasses, smiling"
     },
     {
       "id": "2002:1237",
@@ -542,7 +637,9 @@
       "path_svg": "shapes/popout/svg/popout-34.svg",
       "figma_ids": [
         "2002:1237"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beanie"
     },
     {
       "id": "2002:1239",
@@ -557,7 +654,9 @@
       "path_svg": "shapes/popout/svg/popout-35.svg",
       "figma_ids": [
         "2002:1239"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1241",
@@ -572,7 +671,9 @@
       "path_svg": "shapes/popout/svg/popout-36.svg",
       "figma_ids": [
         "2002:1241"
-      ]
+      ],
+      "kind": "person",
+      "notes": "bald man with beard"
     },
     {
       "id": "2002:1243",
@@ -587,7 +688,9 @@
       "path_svg": "shapes/popout/svg/popout-37.svg",
       "figma_ids": [
         "2002:1243"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Sikh man with turban and beard"
     },
     {
       "id": "2002:1245",
@@ -602,7 +705,9 @@
       "path_svg": "shapes/popout/svg/popout-38.svg",
       "figma_ids": [
         "2002:1245"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, long hair"
     },
     {
       "id": "2002:1247",
@@ -617,7 +722,9 @@
       "path_svg": "shapes/popout/svg/popout-39.svg",
       "figma_ids": [
         "2002:1247"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1249",
@@ -632,7 +739,9 @@
       "path_svg": "shapes/popout/svg/popout-40.svg",
       "figma_ids": [
         "2002:1249"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair"
     },
     {
       "id": "2002:1251",
@@ -647,7 +756,9 @@
       "path_svg": "shapes/popout/svg/popout-41.svg",
       "figma_ids": [
         "2002:1251"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, curly hair"
     },
     {
       "id": "2002:1253",
@@ -662,7 +773,9 @@
       "path_svg": "shapes/popout/svg/popout-42.svg",
       "figma_ids": [
         "2002:1253"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, short hair"
     },
     {
       "id": "2002:1255",
@@ -677,7 +790,9 @@
       "path_svg": "shapes/popout/svg/popout-43.svg",
       "figma_ids": [
         "2002:1255"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person with rainbow hair"
     },
     {
       "id": "2002:1257",
@@ -692,7 +807,9 @@
       "path_svg": "shapes/popout/svg/popout-44.svg",
       "figma_ids": [
         "2002:1257"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair, blue jacket"
     },
     {
       "id": "2002:1259",
@@ -707,7 +824,9 @@
       "path_svg": "shapes/popout/svg/popout-45.svg",
       "figma_ids": [
         "2002:1259"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person, curly blonde hair"
     },
     {
       "id": "2002:1261",
@@ -722,7 +841,9 @@
       "path_svg": "shapes/popout/svg/popout-46.svg",
       "figma_ids": [
         "2002:1261"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1263",
@@ -737,7 +858,9 @@
       "path_svg": "shapes/popout/svg/popout-47.svg",
       "figma_ids": [
         "2002:1263"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman with glasses, afro"
     },
     {
       "id": "2002:1265",
@@ -752,7 +875,9 @@
       "path_svg": "shapes/popout/svg/popout-48.svg",
       "figma_ids": [
         "2002:1265"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, beanie"
     },
     {
       "id": "2002:1267",
@@ -767,7 +892,9 @@
       "path_svg": "shapes/popout/svg/popout-49.svg",
       "figma_ids": [
         "2002:1267"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, blonde, beanie"
     },
     {
       "id": "2002:1269",
@@ -782,7 +909,9 @@
       "path_svg": "shapes/popout/svg/popout-50.svg",
       "figma_ids": [
         "2002:1269"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, cap"
     },
     {
       "id": "2002:1271",
@@ -797,7 +926,9 @@
       "path_svg": "shapes/popout/svg/popout-51.svg",
       "figma_ids": [
         "2002:1271"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blue hair"
     },
     {
       "id": "2002:1273",
@@ -812,7 +943,9 @@
       "path_svg": "shapes/popout/svg/popout-52.svg",
       "figma_ids": [
         "2002:1273"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman with goggles on head"
     },
     {
       "id": "2002:1275",
@@ -827,7 +960,9 @@
       "path_svg": "shapes/popout/svg/popout-53.svg",
       "figma_ids": [
         "2002:1275"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, beard"
     },
     {
       "id": "2002:1277",
@@ -842,7 +977,9 @@
       "path_svg": "shapes/popout/svg/popout-54.svg",
       "figma_ids": [
         "2002:1277"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man with glasses"
     },
     {
       "id": "2002:1279",
@@ -857,7 +994,9 @@
       "path_svg": "shapes/popout/svg/popout-55.svg",
       "figma_ids": [
         "2002:1279"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1281",
@@ -872,7 +1011,9 @@
       "path_svg": "shapes/popout/svg/popout-56.svg",
       "figma_ids": [
         "2002:1281"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, pink hair"
     },
     {
       "id": "2002:1283",
@@ -887,7 +1028,9 @@
       "path_svg": "shapes/popout/svg/popout-57.svg",
       "figma_ids": [
         "2002:1283"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with rainbow/colorful hair"
     },
     {
       "id": "2002:1285",
@@ -902,7 +1045,9 @@
       "path_svg": "shapes/popout/svg/popout-58.svg",
       "figma_ids": [
         "2002:1285"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, dark hair"
     },
     {
       "id": "2002:1287",
@@ -917,7 +1062,9 @@
       "path_svg": "shapes/popout/svg/popout-59.svg",
       "figma_ids": [
         "2002:1287"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray hair and beard"
     },
     {
       "id": "2002:1289",
@@ -932,7 +1079,9 @@
       "path_svg": "shapes/popout/svg/popout-60.svg",
       "figma_ids": [
         "2002:1289"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older woman, gray hair"
     },
     {
       "id": "2002:1291",
@@ -947,7 +1096,9 @@
       "path_svg": "shapes/popout/svg/popout-61.svg",
       "figma_ids": [
         "2002:1291"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1293",
@@ -962,7 +1113,9 @@
       "path_svg": "shapes/popout/svg/popout-62.svg",
       "figma_ids": [
         "2002:1293"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, braided brown hair"
     },
     {
       "id": "2002:1295",
@@ -977,7 +1130,9 @@
       "path_svg": "shapes/popout/svg/popout-63.svg",
       "figma_ids": [
         "2002:1295"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1297",
@@ -992,7 +1147,9 @@
       "path_svg": "shapes/popout/svg/popout-64.svg",
       "figma_ids": [
         "2002:1297"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, red keffiyeh"
     },
     {
       "id": "2002:1299",
@@ -1007,7 +1164,9 @@
       "path_svg": "shapes/popout/svg/popout-65.svg",
       "figma_ids": [
         "2002:1299"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, white keffiyeh"
     },
     {
       "id": "2002:1301",
@@ -1022,7 +1181,9 @@
       "path_svg": "shapes/popout/svg/popout-66.svg",
       "figma_ids": [
         "2002:1301"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, cap"
     },
     {
       "id": "2002:1303",
@@ -1037,7 +1198,10 @@
       "path_svg": "shapes/popout/svg/popout-67.svg",
       "figma_ids": [
         "2002:1303"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "orange tabby cat"
     },
     {
       "id": "2002:1305",
@@ -1052,7 +1216,10 @@
       "path_svg": "shapes/popout/svg/popout-68.svg",
       "figma_ids": [
         "2002:1305"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "golden retriever style dog with glasses"
     },
     {
       "id": "2002:1307",
@@ -1067,7 +1234,10 @@
       "path_svg": "shapes/popout/svg/popout-69.svg",
       "figma_ids": [
         "2002:1307"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with glasses"
     },
     {
       "id": "2002:1309",
@@ -1082,7 +1252,10 @@
       "path_svg": "shapes/popout/svg/popout-70.svg",
       "figma_ids": [
         "2002:1309"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "goat",
+      "notes": "goat with horns"
     },
     {
       "id": "2002:1311",
@@ -1097,7 +1270,10 @@
       "path_svg": "shapes/popout/svg/popout-71.svg",
       "figma_ids": [
         "2002:1311"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "stylized blue cartoon bird"
     },
     {
       "id": "2002:1313",
@@ -1112,7 +1288,10 @@
       "path_svg": "shapes/popout/svg/popout-72.svg",
       "figma_ids": [
         "2002:1313"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "terrier/hound dog"
     },
     {
       "id": "2002:1315",
@@ -1127,7 +1306,10 @@
       "path_svg": "shapes/popout/svg/popout-73.svg",
       "figma_ids": [
         "2002:1315"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with collar"
     },
     {
       "id": "2002:1317",
@@ -1142,7 +1324,10 @@
       "path_svg": "shapes/popout/svg/popout-74.svg",
       "figma_ids": [
         "2002:1317"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "tabby cat"
     },
     {
       "id": "2002:1319",
@@ -1157,7 +1342,10 @@
       "path_svg": "shapes/popout/svg/popout-75.svg",
       "figma_ids": [
         "2002:1319"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "sheep",
+      "notes": "fluffy white lamb/sheep"
     },
     {
       "id": "2002:1321",
@@ -1172,7 +1360,10 @@
       "path_svg": "shapes/popout/svg/popout-76.svg",
       "figma_ids": [
         "2002:1321"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "eagle/bald-eagle style raptor"
     },
     {
       "id": "2002:1323",
@@ -1187,7 +1378,10 @@
       "path_svg": "shapes/popout/svg/popout-77.svg",
       "figma_ids": [
         "2002:1323"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "chicken",
+      "notes": "rooster with red comb"
     },
     {
       "id": "2002:1326",
@@ -1202,7 +1396,9 @@
       "path_svg": "shapes/square/svg/square-01.svg",
       "figma_ids": [
         "2002:1326"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, dark hair"
     },
     {
       "id": "2002:1328",
@@ -1217,7 +1413,9 @@
       "path_svg": "shapes/square/svg/square-02.svg",
       "figma_ids": [
         "2002:1328"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, afro"
     },
     {
       "id": "2002:1330",
@@ -1232,7 +1430,9 @@
       "path_svg": "shapes/square/svg/square-03.svg",
       "figma_ids": [
         "2002:1330"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, brown hair"
     },
     {
       "id": "2002:1332",
@@ -1247,7 +1447,9 @@
       "path_svg": "shapes/square/svg/square-04.svg",
       "figma_ids": [
         "2002:1332"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, hijab"
     },
     {
       "id": "2002:1334",
@@ -1262,7 +1464,9 @@
       "path_svg": "shapes/square/svg/square-05.svg",
       "figma_ids": [
         "2002:1334"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, red hair"
     },
     {
       "id": "2002:1336",
@@ -1277,7 +1481,9 @@
       "path_svg": "shapes/square/svg/square-06.svg",
       "figma_ids": [
         "2002:1336"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair with purple streak"
     },
     {
       "id": "2002:1338",
@@ -1292,7 +1498,9 @@
       "path_svg": "shapes/square/svg/square-07.svg",
       "figma_ids": [
         "2002:1338"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1340",
@@ -1307,7 +1515,9 @@
       "path_svg": "shapes/square/svg/square-08.svg",
       "figma_ids": [
         "2002:1340"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man"
     },
     {
       "id": "2002:1342",
@@ -1322,7 +1532,9 @@
       "path_svg": "shapes/square/svg/square-09.svg",
       "figma_ids": [
         "2002:1342"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1344",
@@ -1337,7 +1549,9 @@
       "path_svg": "shapes/square/svg/square-10.svg",
       "figma_ids": [
         "2002:1344"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, curly hair"
     },
     {
       "id": "2002:1346",
@@ -1352,7 +1566,9 @@
       "path_svg": "shapes/square/svg/square-11.svg",
       "figma_ids": [
         "2002:1346"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man"
     },
     {
       "id": "2002:1348",
@@ -1367,7 +1583,9 @@
       "path_svg": "shapes/square/svg/square-12.svg",
       "figma_ids": [
         "2002:1348"
-      ]
+      ],
+      "kind": "person",
+      "notes": "East Asian man"
     },
     {
       "id": "2002:1350",
@@ -1382,7 +1600,9 @@
       "path_svg": "shapes/square/svg/square-13.svg",
       "figma_ids": [
         "2002:1350"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1352",
@@ -1397,7 +1617,9 @@
       "path_svg": "shapes/square/svg/square-14.svg",
       "figma_ids": [
         "2002:1352"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1354",
@@ -1412,7 +1634,9 @@
       "path_svg": "shapes/square/svg/square-15.svg",
       "figma_ids": [
         "2002:1354"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, long hair"
     },
     {
       "id": "2002:1356",
@@ -1427,7 +1651,9 @@
       "path_svg": "shapes/square/svg/square-16.svg",
       "figma_ids": [
         "2002:1356"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids, VR/AR goggles"
     },
     {
       "id": "2002:1358",
@@ -1442,7 +1668,9 @@
       "path_svg": "shapes/square/svg/square-17.svg",
       "figma_ids": [
         "2002:1358"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1360",
@@ -1457,7 +1685,9 @@
       "path_svg": "shapes/square/svg/square-18.svg",
       "figma_ids": [
         "2002:1360"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blonde bob"
     },
     {
       "id": "2002:1362",
@@ -1472,7 +1702,9 @@
       "path_svg": "shapes/square/svg/square-19.svg",
       "figma_ids": [
         "2002:1362"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beard"
     },
     {
       "id": "2002:1364",
@@ -1487,7 +1719,9 @@
       "path_svg": "shapes/square/svg/square-20.svg",
       "figma_ids": [
         "2002:1364"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1366",
@@ -1502,7 +1736,9 @@
       "path_svg": "shapes/square/svg/square-21.svg",
       "figma_ids": [
         "2002:1366"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids"
     },
     {
       "id": "2002:1368",
@@ -1517,7 +1753,9 @@
       "path_svg": "shapes/square/svg/square-22.svg",
       "figma_ids": [
         "2002:1368"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1370",
@@ -1532,7 +1770,9 @@
       "path_svg": "shapes/square/svg/square-23.svg",
       "figma_ids": [
         "2002:1370"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1372",
@@ -1547,7 +1787,9 @@
       "path_svg": "shapes/square/svg/square-24.svg",
       "figma_ids": [
         "2002:1372"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man, cap"
     },
     {
       "id": "2002:1374",
@@ -1562,7 +1804,9 @@
       "path_svg": "shapes/square/svg/square-25.svg",
       "figma_ids": [
         "2002:1374"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1376",
@@ -1577,7 +1821,9 @@
       "path_svg": "shapes/square/svg/square-26.svg",
       "figma_ids": [
         "2002:1376"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1378",
@@ -1592,7 +1838,9 @@
       "path_svg": "shapes/square/svg/square-27.svg",
       "figma_ids": [
         "2002:1378"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, headset"
     },
     {
       "id": "2002:1380",
@@ -1607,7 +1855,9 @@
       "path_svg": "shapes/square/svg/square-28.svg",
       "figma_ids": [
         "2002:1380"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1382",
@@ -1622,7 +1872,9 @@
       "path_svg": "shapes/square/svg/square-29.svg",
       "figma_ids": [
         "2002:1382"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, slight beard"
     },
     {
       "id": "2002:1384",
@@ -1637,7 +1889,9 @@
       "path_svg": "shapes/square/svg/square-30.svg",
       "figma_ids": [
         "2002:1384"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1386",
@@ -1652,7 +1906,9 @@
       "path_svg": "shapes/square/svg/square-31.svg",
       "figma_ids": [
         "2002:1386"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray beard"
     },
     {
       "id": "2002:1388",
@@ -1667,7 +1923,9 @@
       "path_svg": "shapes/square/svg/square-32.svg",
       "figma_ids": [
         "2002:1388"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, red curly hair"
     },
     {
       "id": "2002:1390",
@@ -1682,7 +1940,9 @@
       "path_svg": "shapes/square/svg/square-33.svg",
       "figma_ids": [
         "2002:1390"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man with glasses, smiling"
     },
     {
       "id": "2002:1392",
@@ -1697,7 +1957,9 @@
       "path_svg": "shapes/square/svg/square-34.svg",
       "figma_ids": [
         "2002:1392"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beanie"
     },
     {
       "id": "2002:1394",
@@ -1712,7 +1974,9 @@
       "path_svg": "shapes/square/svg/square-35.svg",
       "figma_ids": [
         "2002:1394"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1396",
@@ -1727,7 +1991,9 @@
       "path_svg": "shapes/square/svg/square-36.svg",
       "figma_ids": [
         "2002:1396"
-      ]
+      ],
+      "kind": "person",
+      "notes": "bald man with beard"
     },
     {
       "id": "2002:1398",
@@ -1742,7 +2008,9 @@
       "path_svg": "shapes/square/svg/square-37.svg",
       "figma_ids": [
         "2002:1398"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Sikh man with turban and beard"
     },
     {
       "id": "2002:1400",
@@ -1757,7 +2025,9 @@
       "path_svg": "shapes/square/svg/square-38.svg",
       "figma_ids": [
         "2002:1400"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, long hair"
     },
     {
       "id": "2002:1402",
@@ -1772,7 +2042,9 @@
       "path_svg": "shapes/square/svg/square-39.svg",
       "figma_ids": [
         "2002:1402"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1404",
@@ -1787,7 +2059,9 @@
       "path_svg": "shapes/square/svg/square-40.svg",
       "figma_ids": [
         "2002:1404"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair"
     },
     {
       "id": "2002:1406",
@@ -1802,7 +2076,9 @@
       "path_svg": "shapes/square/svg/square-41.svg",
       "figma_ids": [
         "2002:1406"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, curly hair"
     },
     {
       "id": "2002:1408",
@@ -1817,7 +2093,9 @@
       "path_svg": "shapes/square/svg/square-42.svg",
       "figma_ids": [
         "2002:1408"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, short hair"
     },
     {
       "id": "2002:1410",
@@ -1832,7 +2110,9 @@
       "path_svg": "shapes/square/svg/square-43.svg",
       "figma_ids": [
         "2002:1410"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person with rainbow hair"
     },
     {
       "id": "2002:1412",
@@ -1847,7 +2127,9 @@
       "path_svg": "shapes/square/svg/square-44.svg",
       "figma_ids": [
         "2002:1412"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair, blue jacket"
     },
     {
       "id": "2002:1414",
@@ -1862,7 +2144,9 @@
       "path_svg": "shapes/square/svg/square-45.svg",
       "figma_ids": [
         "2002:1414"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person, curly blonde hair"
     },
     {
       "id": "2002:1416",
@@ -1877,7 +2161,9 @@
       "path_svg": "shapes/square/svg/square-46.svg",
       "figma_ids": [
         "2002:1416"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1418",
@@ -1892,7 +2178,9 @@
       "path_svg": "shapes/square/svg/square-47.svg",
       "figma_ids": [
         "2002:1418"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman with glasses, afro"
     },
     {
       "id": "2002:1420",
@@ -1907,7 +2195,9 @@
       "path_svg": "shapes/square/svg/square-48.svg",
       "figma_ids": [
         "2002:1420"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, beanie"
     },
     {
       "id": "2002:1422",
@@ -1922,7 +2212,9 @@
       "path_svg": "shapes/square/svg/square-49.svg",
       "figma_ids": [
         "2002:1422"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, blonde, beanie"
     },
     {
       "id": "2002:1424",
@@ -1937,7 +2229,9 @@
       "path_svg": "shapes/square/svg/square-50.svg",
       "figma_ids": [
         "2002:1424"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, cap"
     },
     {
       "id": "2002:1426",
@@ -1952,7 +2246,9 @@
       "path_svg": "shapes/square/svg/square-51.svg",
       "figma_ids": [
         "2002:1426"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blue hair"
     },
     {
       "id": "2002:1428",
@@ -1967,7 +2263,9 @@
       "path_svg": "shapes/square/svg/square-52.svg",
       "figma_ids": [
         "2002:1428"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman with goggles on head"
     },
     {
       "id": "2002:1430",
@@ -1982,7 +2280,9 @@
       "path_svg": "shapes/square/svg/square-53.svg",
       "figma_ids": [
         "2002:1430"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, beard"
     },
     {
       "id": "2002:1432",
@@ -1997,7 +2297,9 @@
       "path_svg": "shapes/square/svg/square-54.svg",
       "figma_ids": [
         "2002:1432"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man with glasses"
     },
     {
       "id": "2002:1434",
@@ -2012,7 +2314,9 @@
       "path_svg": "shapes/square/svg/square-55.svg",
       "figma_ids": [
         "2002:1434"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1436",
@@ -2027,7 +2331,9 @@
       "path_svg": "shapes/square/svg/square-56.svg",
       "figma_ids": [
         "2002:1436"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, pink hair"
     },
     {
       "id": "2002:1438",
@@ -2042,7 +2348,9 @@
       "path_svg": "shapes/square/svg/square-57.svg",
       "figma_ids": [
         "2002:1438"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with rainbow/colorful hair"
     },
     {
       "id": "2002:1440",
@@ -2057,7 +2365,9 @@
       "path_svg": "shapes/square/svg/square-58.svg",
       "figma_ids": [
         "2002:1440"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, dark hair"
     },
     {
       "id": "2002:1442",
@@ -2072,7 +2382,9 @@
       "path_svg": "shapes/square/svg/square-59.svg",
       "figma_ids": [
         "2002:1442"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray hair and beard"
     },
     {
       "id": "2002:1444",
@@ -2087,7 +2399,9 @@
       "path_svg": "shapes/square/svg/square-60.svg",
       "figma_ids": [
         "2002:1444"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older woman, gray hair"
     },
     {
       "id": "2002:1446",
@@ -2102,7 +2416,9 @@
       "path_svg": "shapes/square/svg/square-61.svg",
       "figma_ids": [
         "2002:1446"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1448",
@@ -2117,7 +2433,9 @@
       "path_svg": "shapes/square/svg/square-62.svg",
       "figma_ids": [
         "2002:1448"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, braided brown hair"
     },
     {
       "id": "2002:1450",
@@ -2132,7 +2450,9 @@
       "path_svg": "shapes/square/svg/square-63.svg",
       "figma_ids": [
         "2002:1450"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1452",
@@ -2147,7 +2467,9 @@
       "path_svg": "shapes/square/svg/square-64.svg",
       "figma_ids": [
         "2002:1452"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, red keffiyeh"
     },
     {
       "id": "2002:1454",
@@ -2162,7 +2484,9 @@
       "path_svg": "shapes/square/svg/square-65.svg",
       "figma_ids": [
         "2002:1454"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, white keffiyeh"
     },
     {
       "id": "2002:1456",
@@ -2177,7 +2501,9 @@
       "path_svg": "shapes/square/svg/square-66.svg",
       "figma_ids": [
         "2002:1456"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, cap"
     },
     {
       "id": "2002:1458",
@@ -2192,7 +2518,10 @@
       "path_svg": "shapes/square/svg/square-67.svg",
       "figma_ids": [
         "2002:1458"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "orange tabby cat"
     },
     {
       "id": "2002:1460",
@@ -2207,7 +2536,10 @@
       "path_svg": "shapes/square/svg/square-68.svg",
       "figma_ids": [
         "2002:1460"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "golden retriever style dog with glasses"
     },
     {
       "id": "2002:1462",
@@ -2222,7 +2554,10 @@
       "path_svg": "shapes/square/svg/square-69.svg",
       "figma_ids": [
         "2002:1462"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with glasses"
     },
     {
       "id": "2002:1464",
@@ -2237,7 +2572,10 @@
       "path_svg": "shapes/square/svg/square-70.svg",
       "figma_ids": [
         "2002:1464"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "goat",
+      "notes": "goat with horns"
     },
     {
       "id": "2002:1466",
@@ -2252,7 +2590,10 @@
       "path_svg": "shapes/square/svg/square-71.svg",
       "figma_ids": [
         "2002:1466"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "stylized blue cartoon bird"
     },
     {
       "id": "2002:1468",
@@ -2267,7 +2608,10 @@
       "path_svg": "shapes/square/svg/square-72.svg",
       "figma_ids": [
         "2002:1468"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "terrier/hound dog"
     },
     {
       "id": "2002:1470",
@@ -2282,7 +2626,10 @@
       "path_svg": "shapes/square/svg/square-73.svg",
       "figma_ids": [
         "2002:1470"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with collar"
     },
     {
       "id": "2002:1472",
@@ -2297,7 +2644,10 @@
       "path_svg": "shapes/square/svg/square-74.svg",
       "figma_ids": [
         "2002:1472"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "tabby cat"
     },
     {
       "id": "2002:1474",
@@ -2312,7 +2662,10 @@
       "path_svg": "shapes/square/svg/square-75.svg",
       "figma_ids": [
         "2002:1474"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "sheep",
+      "notes": "fluffy white lamb/sheep"
     },
     {
       "id": "2002:1476",
@@ -2327,7 +2680,10 @@
       "path_svg": "shapes/square/svg/square-76.svg",
       "figma_ids": [
         "2002:1476"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "eagle/bald-eagle style raptor"
     },
     {
       "id": "2002:1478",
@@ -2342,7 +2698,10 @@
       "path_svg": "shapes/square/svg/square-77.svg",
       "figma_ids": [
         "2002:1478"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "chicken",
+      "notes": "rooster with red comb"
     },
     {
       "id": "2002:1481",
@@ -2357,7 +2716,9 @@
       "path_svg": "shapes/circle/svg/circle-01.svg",
       "figma_ids": [
         "2002:1481"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, dark hair"
     },
     {
       "id": "2002:1483",
@@ -2372,7 +2733,9 @@
       "path_svg": "shapes/circle/svg/circle-02.svg",
       "figma_ids": [
         "2002:1483"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, afro"
     },
     {
       "id": "2002:1485",
@@ -2387,7 +2750,9 @@
       "path_svg": "shapes/circle/svg/circle-03.svg",
       "figma_ids": [
         "2002:1485"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, brown hair"
     },
     {
       "id": "2002:1487",
@@ -2402,7 +2767,9 @@
       "path_svg": "shapes/circle/svg/circle-04.svg",
       "figma_ids": [
         "2002:1487"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, hijab"
     },
     {
       "id": "2002:1489",
@@ -2417,7 +2784,9 @@
       "path_svg": "shapes/circle/svg/circle-05.svg",
       "figma_ids": [
         "2002:1489"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, red hair"
     },
     {
       "id": "2002:1491",
@@ -2432,7 +2801,9 @@
       "path_svg": "shapes/circle/svg/circle-06.svg",
       "figma_ids": [
         "2002:1491"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair with purple streak"
     },
     {
       "id": "2002:1493",
@@ -2447,7 +2818,9 @@
       "path_svg": "shapes/circle/svg/circle-07.svg",
       "figma_ids": [
         "2002:1493"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1495",
@@ -2462,7 +2835,9 @@
       "path_svg": "shapes/circle/svg/circle-08.svg",
       "figma_ids": [
         "2002:1495"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man"
     },
     {
       "id": "2002:1497",
@@ -2477,7 +2852,9 @@
       "path_svg": "shapes/circle/svg/circle-09.svg",
       "figma_ids": [
         "2002:1497"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1499",
@@ -2492,7 +2869,9 @@
       "path_svg": "shapes/circle/svg/circle-10.svg",
       "figma_ids": [
         "2002:1499"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, curly hair"
     },
     {
       "id": "2002:1501",
@@ -2507,7 +2886,9 @@
       "path_svg": "shapes/circle/svg/circle-11.svg",
       "figma_ids": [
         "2002:1501"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man"
     },
     {
       "id": "2002:1503",
@@ -2522,7 +2903,9 @@
       "path_svg": "shapes/circle/svg/circle-12.svg",
       "figma_ids": [
         "2002:1503"
-      ]
+      ],
+      "kind": "person",
+      "notes": "East Asian man"
     },
     {
       "id": "2002:1505",
@@ -2537,7 +2920,9 @@
       "path_svg": "shapes/circle/svg/circle-13.svg",
       "figma_ids": [
         "2002:1505"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1507",
@@ -2552,7 +2937,9 @@
       "path_svg": "shapes/circle/svg/circle-14.svg",
       "figma_ids": [
         "2002:1507"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1509",
@@ -2567,7 +2954,9 @@
       "path_svg": "shapes/circle/svg/circle-15.svg",
       "figma_ids": [
         "2002:1509"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, glasses, long hair"
     },
     {
       "id": "2002:1511",
@@ -2582,7 +2971,9 @@
       "path_svg": "shapes/circle/svg/circle-16.svg",
       "figma_ids": [
         "2002:1511"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids, VR/AR goggles"
     },
     {
       "id": "2002:1513",
@@ -2597,7 +2988,9 @@
       "path_svg": "shapes/circle/svg/circle-17.svg",
       "figma_ids": [
         "2002:1513"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1515",
@@ -2612,7 +3005,9 @@
       "path_svg": "shapes/circle/svg/circle-18.svg",
       "figma_ids": [
         "2002:1515"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blonde bob"
     },
     {
       "id": "2002:1517",
@@ -2627,7 +3022,9 @@
       "path_svg": "shapes/circle/svg/circle-19.svg",
       "figma_ids": [
         "2002:1517"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beard"
     },
     {
       "id": "2002:1519",
@@ -2642,7 +3039,9 @@
       "path_svg": "shapes/circle/svg/circle-20.svg",
       "figma_ids": [
         "2002:1519"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1521",
@@ -2657,7 +3056,9 @@
       "path_svg": "shapes/circle/svg/circle-21.svg",
       "figma_ids": [
         "2002:1521"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman, braids"
     },
     {
       "id": "2002:1523",
@@ -2672,7 +3073,9 @@
       "path_svg": "shapes/circle/svg/circle-22.svg",
       "figma_ids": [
         "2002:1523"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1525",
@@ -2687,7 +3090,9 @@
       "path_svg": "shapes/circle/svg/circle-23.svg",
       "figma_ids": [
         "2002:1525"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, long dark hair"
     },
     {
       "id": "2002:1527",
@@ -2702,7 +3107,9 @@
       "path_svg": "shapes/circle/svg/circle-24.svg",
       "figma_ids": [
         "2002:1527"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man, cap"
     },
     {
       "id": "2002:1529",
@@ -2717,7 +3124,9 @@
       "path_svg": "shapes/circle/svg/circle-25.svg",
       "figma_ids": [
         "2002:1529"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with glasses"
     },
     {
       "id": "2002:1531",
@@ -2732,7 +3141,9 @@
       "path_svg": "shapes/circle/svg/circle-26.svg",
       "figma_ids": [
         "2002:1531"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1533",
@@ -2747,7 +3158,9 @@
       "path_svg": "shapes/circle/svg/circle-27.svg",
       "figma_ids": [
         "2002:1533"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, headset"
     },
     {
       "id": "2002:1535",
@@ -2762,7 +3175,9 @@
       "path_svg": "shapes/circle/svg/circle-28.svg",
       "figma_ids": [
         "2002:1535"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1537",
@@ -2777,7 +3192,9 @@
       "path_svg": "shapes/circle/svg/circle-29.svg",
       "figma_ids": [
         "2002:1537"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, slight beard"
     },
     {
       "id": "2002:1539",
@@ -2792,7 +3209,9 @@
       "path_svg": "shapes/circle/svg/circle-30.svg",
       "figma_ids": [
         "2002:1539"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1541",
@@ -2807,7 +3226,9 @@
       "path_svg": "shapes/circle/svg/circle-31.svg",
       "figma_ids": [
         "2002:1541"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray beard"
     },
     {
       "id": "2002:1543",
@@ -2822,7 +3243,9 @@
       "path_svg": "shapes/circle/svg/circle-32.svg",
       "figma_ids": [
         "2002:1543"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, red curly hair"
     },
     {
       "id": "2002:1545",
@@ -2837,7 +3260,9 @@
       "path_svg": "shapes/circle/svg/circle-33.svg",
       "figma_ids": [
         "2002:1545"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young man with glasses, smiling"
     },
     {
       "id": "2002:1547",
@@ -2852,7 +3277,9 @@
       "path_svg": "shapes/circle/svg/circle-34.svg",
       "figma_ids": [
         "2002:1547"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, beanie"
     },
     {
       "id": "2002:1549",
@@ -2867,7 +3294,9 @@
       "path_svg": "shapes/circle/svg/circle-35.svg",
       "figma_ids": [
         "2002:1549"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman"
     },
     {
       "id": "2002:1551",
@@ -2882,7 +3311,9 @@
       "path_svg": "shapes/circle/svg/circle-36.svg",
       "figma_ids": [
         "2002:1551"
-      ]
+      ],
+      "kind": "person",
+      "notes": "bald man with beard"
     },
     {
       "id": "2002:1553",
@@ -2897,7 +3328,9 @@
       "path_svg": "shapes/circle/svg/circle-37.svg",
       "figma_ids": [
         "2002:1553"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Sikh man with turban and beard"
     },
     {
       "id": "2002:1555",
@@ -2905,14 +3338,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar77",
-      "slug": "circle-avatar-avatar77",
+      "slug": "circle-77",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar77.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar77.svg",
+      "path_png": "shapes/circle/png/circle-77.png",
+      "path_svg": "shapes/circle/svg/circle-77.svg",
       "figma_ids": [
         "2002:1555"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "chicken",
+      "notes": "rooster with red comb"
     },
     {
       "id": "2002:1557",
@@ -2920,14 +3356,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar76",
-      "slug": "circle-avatar-avatar76",
+      "slug": "circle-76",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar76.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar76.svg",
+      "path_png": "shapes/circle/png/circle-76.png",
+      "path_svg": "shapes/circle/svg/circle-76.svg",
       "figma_ids": [
         "2002:1557"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "eagle/bald-eagle style raptor"
     },
     {
       "id": "2002:1559",
@@ -2935,14 +3374,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar75",
-      "slug": "circle-avatar-avatar75",
+      "slug": "circle-75",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar75.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar75.svg",
+      "path_png": "shapes/circle/png/circle-75.png",
+      "path_svg": "shapes/circle/svg/circle-75.svg",
       "figma_ids": [
         "2002:1559"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "sheep",
+      "notes": "fluffy white lamb/sheep"
     },
     {
       "id": "2002:1561",
@@ -2950,14 +3392,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar74",
-      "slug": "circle-avatar-avatar74",
+      "slug": "circle-74",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar74.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar74.svg",
+      "path_png": "shapes/circle/png/circle-74.png",
+      "path_svg": "shapes/circle/svg/circle-74.svg",
       "figma_ids": [
         "2002:1561"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "tabby cat"
     },
     {
       "id": "2002:1563",
@@ -2965,14 +3410,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar73",
-      "slug": "circle-avatar-avatar73",
+      "slug": "circle-73",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar73.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar73.svg",
+      "path_png": "shapes/circle/png/circle-73.png",
+      "path_svg": "shapes/circle/svg/circle-73.svg",
       "figma_ids": [
         "2002:1563"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with collar"
     },
     {
       "id": "2002:1565",
@@ -2980,14 +3428,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar72",
-      "slug": "circle-avatar-avatar72",
+      "slug": "circle-72",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar72.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar72.svg",
+      "path_png": "shapes/circle/png/circle-72.png",
+      "path_svg": "shapes/circle/svg/circle-72.svg",
       "figma_ids": [
         "2002:1565"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "terrier/hound dog"
     },
     {
       "id": "2002:1567",
@@ -2995,14 +3446,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar71",
-      "slug": "circle-avatar-avatar71",
+      "slug": "circle-71",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar71.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar71.svg",
+      "path_png": "shapes/circle/png/circle-71.png",
+      "path_svg": "shapes/circle/svg/circle-71.svg",
       "figma_ids": [
         "2002:1567"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "bird",
+      "notes": "stylized blue cartoon bird"
     },
     {
       "id": "2002:1569",
@@ -3010,14 +3464,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar70",
-      "slug": "circle-avatar-avatar70",
+      "slug": "circle-70",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar70.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar70.svg",
+      "path_png": "shapes/circle/png/circle-70.png",
+      "path_svg": "shapes/circle/svg/circle-70.svg",
       "figma_ids": [
         "2002:1569"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "goat",
+      "notes": "goat with horns"
     },
     {
       "id": "2002:1571",
@@ -3025,14 +3482,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar69",
-      "slug": "circle-avatar-avatar69",
+      "slug": "circle-69",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar69.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar69.svg",
+      "path_png": "shapes/circle/png/circle-69.png",
+      "path_svg": "shapes/circle/svg/circle-69.svg",
       "figma_ids": [
         "2002:1571"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "gray cat with glasses"
     },
     {
       "id": "2002:1573",
@@ -3040,14 +3500,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar68",
-      "slug": "circle-avatar-avatar68",
+      "slug": "circle-68",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar68.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar68.svg",
+      "path_png": "shapes/circle/png/circle-68.png",
+      "path_svg": "shapes/circle/svg/circle-68.svg",
       "figma_ids": [
         "2002:1573"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "dog",
+      "notes": "golden retriever style dog with glasses"
     },
     {
       "id": "2002:1575",
@@ -3055,14 +3518,17 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar67",
-      "slug": "circle-avatar-avatar67",
+      "slug": "circle-67",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar67.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar67.svg",
+      "path_png": "shapes/circle/png/circle-67.png",
+      "path_svg": "shapes/circle/svg/circle-67.svg",
       "figma_ids": [
         "2002:1575"
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat",
+      "notes": "orange tabby cat"
     },
     {
       "id": "2002:1577",
@@ -3070,14 +3536,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar66",
-      "slug": "circle-avatar-avatar66",
+      "slug": "circle-66",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar66.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar66.svg",
+      "path_png": "shapes/circle/png/circle-66.png",
+      "path_svg": "shapes/circle/svg/circle-66.svg",
       "figma_ids": [
         "2002:1577"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, cap"
     },
     {
       "id": "2002:1579",
@@ -3085,14 +3553,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar65",
-      "slug": "circle-avatar-avatar65",
+      "slug": "circle-65",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar65.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar65.svg",
+      "path_png": "shapes/circle/png/circle-65.png",
+      "path_svg": "shapes/circle/svg/circle-65.svg",
       "figma_ids": [
         "2002:1579"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, white keffiyeh"
     },
     {
       "id": "2002:1581",
@@ -3100,14 +3570,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar64",
-      "slug": "circle-avatar-avatar64",
+      "slug": "circle-64",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar64.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar64.svg",
+      "path_png": "shapes/circle/png/circle-64.png",
+      "path_svg": "shapes/circle/svg/circle-64.svg",
       "figma_ids": [
         "2002:1581"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Arab man, red keffiyeh"
     },
     {
       "id": "2002:1583",
@@ -3115,14 +3587,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar63",
-      "slug": "circle-avatar-avatar63",
+      "slug": "circle-63",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar63.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar63.svg",
+      "path_png": "shapes/circle/png/circle-63.png",
+      "path_svg": "shapes/circle/svg/circle-63.svg",
       "figma_ids": [
         "2002:1583"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman"
     },
     {
       "id": "2002:1585",
@@ -3130,14 +3604,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar62",
-      "slug": "circle-avatar-avatar62",
+      "slug": "circle-62",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar62.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar62.svg",
+      "path_png": "shapes/circle/png/circle-62.png",
+      "path_svg": "shapes/circle/svg/circle-62.svg",
       "figma_ids": [
         "2002:1585"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, braided brown hair"
     },
     {
       "id": "2002:1587",
@@ -3145,14 +3621,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar61",
-      "slug": "circle-avatar-avatar61",
+      "slug": "circle-61",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar61.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar61.svg",
+      "path_png": "shapes/circle/png/circle-61.png",
+      "path_svg": "shapes/circle/svg/circle-61.svg",
       "figma_ids": [
         "2002:1587"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, brown hair"
     },
     {
       "id": "2002:1589",
@@ -3160,14 +3638,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar60",
-      "slug": "circle-avatar-avatar60",
+      "slug": "circle-60",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar60.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar60.svg",
+      "path_png": "shapes/circle/png/circle-60.png",
+      "path_svg": "shapes/circle/svg/circle-60.svg",
       "figma_ids": [
         "2002:1589"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older woman, gray hair"
     },
     {
       "id": "2002:1591",
@@ -3175,14 +3655,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar59",
-      "slug": "circle-avatar-avatar59",
+      "slug": "circle-59",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar59.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar59.svg",
+      "path_png": "shapes/circle/png/circle-59.png",
+      "path_svg": "shapes/circle/svg/circle-59.svg",
       "figma_ids": [
         "2002:1591"
-      ]
+      ],
+      "kind": "person",
+      "notes": "older man, gray hair and beard"
     },
     {
       "id": "2002:1593",
@@ -3190,14 +3672,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar58",
-      "slug": "circle-avatar-avatar58",
+      "slug": "circle-58",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar58.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar58.svg",
+      "path_png": "shapes/circle/png/circle-58.png",
+      "path_svg": "shapes/circle/svg/circle-58.svg",
       "figma_ids": [
         "2002:1593"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, dark hair"
     },
     {
       "id": "2002:1595",
@@ -3205,14 +3689,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar57",
-      "slug": "circle-avatar-avatar57",
+      "slug": "circle-57",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar57.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar57.svg",
+      "path_png": "shapes/circle/png/circle-57.png",
+      "path_svg": "shapes/circle/svg/circle-57.svg",
       "figma_ids": [
         "2002:1595"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman with rainbow/colorful hair"
     },
     {
       "id": "2002:1597",
@@ -3220,14 +3706,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar56",
-      "slug": "circle-avatar-avatar56",
+      "slug": "circle-56",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar56.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar56.svg",
+      "path_png": "shapes/circle/png/circle-56.png",
+      "path_svg": "shapes/circle/svg/circle-56.svg",
       "figma_ids": [
         "2002:1597"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, pink hair"
     },
     {
       "id": "2002:1599",
@@ -3235,14 +3723,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar55",
-      "slug": "circle-avatar-avatar55",
+      "slug": "circle-55",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar55.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar55.svg",
+      "path_png": "shapes/circle/png/circle-55.png",
+      "path_svg": "shapes/circle/svg/circle-55.svg",
       "figma_ids": [
         "2002:1599"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, beard"
     },
     {
       "id": "2002:1601",
@@ -3250,14 +3740,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar54",
-      "slug": "circle-avatar-avatar54",
+      "slug": "circle-54",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar54.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar54.svg",
+      "path_png": "shapes/circle/png/circle-54.png",
+      "path_svg": "shapes/circle/svg/circle-54.svg",
       "figma_ids": [
         "2002:1601"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man with glasses"
     },
     {
       "id": "2002:1603",
@@ -3265,14 +3757,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar53",
-      "slug": "circle-avatar-avatar53",
+      "slug": "circle-53",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar53.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar53.svg",
+      "path_png": "shapes/circle/png/circle-53.png",
+      "path_svg": "shapes/circle/svg/circle-53.svg",
       "figma_ids": [
         "2002:1603"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair, beard"
     },
     {
       "id": "2002:1605",
@@ -3280,14 +3774,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar52",
-      "slug": "circle-avatar-avatar52",
+      "slug": "circle-52",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar52.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar52.svg",
+      "path_png": "shapes/circle/png/circle-52.png",
+      "path_svg": "shapes/circle/svg/circle-52.svg",
       "figma_ids": [
         "2002:1605"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman with goggles on head"
     },
     {
       "id": "2002:1607",
@@ -3295,14 +3791,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar51",
-      "slug": "circle-avatar-avatar51",
+      "slug": "circle-51",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar51.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar51.svg",
+      "path_png": "shapes/circle/png/circle-51.png",
+      "path_svg": "shapes/circle/svg/circle-51.svg",
       "figma_ids": [
         "2002:1607"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, blue hair"
     },
     {
       "id": "2002:1609",
@@ -3310,14 +3808,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar50",
-      "slug": "circle-avatar-avatar50",
+      "slug": "circle-50",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar50.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar50.svg",
+      "path_png": "shapes/circle/png/circle-50.png",
+      "path_svg": "shapes/circle/svg/circle-50.svg",
       "figma_ids": [
         "2002:1609"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, cap"
     },
     {
       "id": "2002:1611",
@@ -3325,14 +3825,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar49",
-      "slug": "circle-avatar-avatar49",
+      "slug": "circle-49",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar49.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar49.svg",
+      "path_png": "shapes/circle/png/circle-49.png",
+      "path_svg": "shapes/circle/svg/circle-49.svg",
       "figma_ids": [
         "2002:1611"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, blonde, beanie"
     },
     {
       "id": "2002:1613",
@@ -3340,14 +3842,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar48",
-      "slug": "circle-avatar-avatar48",
+      "slug": "circle-48",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar48.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar48.svg",
+      "path_png": "shapes/circle/png/circle-48.png",
+      "path_svg": "shapes/circle/svg/circle-48.svg",
       "figma_ids": [
         "2002:1613"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, beanie"
     },
     {
       "id": "2002:1615",
@@ -3355,14 +3859,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar47",
-      "slug": "circle-avatar-avatar47",
+      "slug": "circle-47",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar47.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar47.svg",
+      "path_png": "shapes/circle/png/circle-47.png",
+      "path_svg": "shapes/circle/svg/circle-47.svg",
       "figma_ids": [
         "2002:1615"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black woman with glasses, afro"
     },
     {
       "id": "2002:1617",
@@ -3370,14 +3876,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar46",
-      "slug": "circle-avatar-avatar46",
+      "slug": "circle-46",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar46.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar46.svg",
+      "path_png": "shapes/circle/png/circle-46.png",
+      "path_svg": "shapes/circle/svg/circle-46.svg",
       "figma_ids": [
         "2002:1617"
-      ]
+      ],
+      "kind": "person",
+      "notes": "man, dark hair"
     },
     {
       "id": "2002:1619",
@@ -3385,14 +3893,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar45",
-      "slug": "circle-avatar-avatar45",
+      "slug": "circle-45",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar45.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar45.svg",
+      "path_png": "shapes/circle/png/circle-45.png",
+      "path_svg": "shapes/circle/svg/circle-45.svg",
       "figma_ids": [
         "2002:1619"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person, curly blonde hair"
     },
     {
       "id": "2002:1621",
@@ -3400,14 +3910,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar44",
-      "slug": "circle-avatar-avatar44",
+      "slug": "circle-44",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar44.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar44.svg",
+      "path_png": "shapes/circle/png/circle-44.png",
+      "path_svg": "shapes/circle/svg/circle-44.svg",
       "figma_ids": [
         "2002:1621"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair, blue jacket"
     },
     {
       "id": "2002:1623",
@@ -3415,14 +3927,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar43",
-      "slug": "circle-avatar-avatar43",
+      "slug": "circle-43",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar43.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar43.svg",
+      "path_png": "shapes/circle/png/circle-43.png",
+      "path_svg": "shapes/circle/svg/circle-43.svg",
       "figma_ids": [
         "2002:1623"
-      ]
+      ],
+      "kind": "person",
+      "notes": "person with rainbow hair"
     },
     {
       "id": "2002:1625",
@@ -3430,14 +3944,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar42",
-      "slug": "circle-avatar-avatar42",
+      "slug": "circle-42",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar42.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar42.svg",
+      "path_png": "shapes/circle/png/circle-42.png",
+      "path_svg": "shapes/circle/svg/circle-42.svg",
       "figma_ids": [
         "2002:1625"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Black man, short hair"
     },
     {
       "id": "2002:1627",
@@ -3445,14 +3961,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar41",
-      "slug": "circle-avatar-avatar41",
+      "slug": "circle-41",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar41.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar41.svg",
+      "path_png": "shapes/circle/png/circle-41.png",
+      "path_svg": "shapes/circle/svg/circle-41.svg",
       "figma_ids": [
         "2002:1627"
-      ]
+      ],
+      "kind": "person",
+      "notes": "blonde woman, curly hair"
     },
     {
       "id": "2002:1629",
@@ -3460,14 +3978,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar40",
-      "slug": "circle-avatar-avatar40",
+      "slug": "circle-40",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar40.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar40.svg",
+      "path_png": "shapes/circle/png/circle-40.png",
+      "path_svg": "shapes/circle/svg/circle-40.svg",
       "figma_ids": [
         "2002:1629"
-      ]
+      ],
+      "kind": "person",
+      "notes": "woman, dark hair"
     },
     {
       "id": "2002:1631",
@@ -3475,14 +3995,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar39",
-      "slug": "circle-avatar-avatar39",
+      "slug": "circle-39",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar39.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar39.svg",
+      "path_png": "shapes/circle/png/circle-39.png",
+      "path_svg": "shapes/circle/svg/circle-39.svg",
       "figma_ids": [
         "2002:1631"
-      ]
+      ],
+      "kind": "person",
+      "notes": "young woman, dark hair"
     },
     {
       "id": "2002:1633",
@@ -3490,14 +4012,16 @@
       "group": "Circle",
       "group_slug": "circle",
       "name": "Avatar=Avatar38",
-      "slug": "circle-avatar-avatar38",
+      "slug": "circle-38",
       "width": 500,
       "height": 500,
-      "path_png": "shapes/circle/png/circle-avatar-avatar38.png",
-      "path_svg": "shapes/circle/svg/circle-avatar-avatar38.svg",
+      "path_png": "shapes/circle/png/circle-38.png",
+      "path_svg": "shapes/circle/svg/circle-38.svg",
       "figma_ids": [
         "2002:1633"
-      ]
+      ],
+      "kind": "person",
+      "notes": "Asian woman, long hair"
     },
     {
       "id": "2002:1637",
@@ -3519,7 +4043,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1643",
@@ -3541,7 +4066,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1649",
@@ -3563,7 +4089,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1655",
@@ -3585,7 +4112,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1661",
@@ -3607,7 +4135,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1667",
@@ -3629,7 +4158,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1673",
@@ -3651,7 +4181,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1679",
@@ -3673,7 +4204,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1685",
@@ -3695,7 +4227,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1691",
@@ -3717,7 +4250,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1697",
@@ -3739,7 +4273,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1703",
@@ -3761,7 +4296,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1709",
@@ -3783,7 +4319,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1715",
@@ -3805,7 +4342,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1722",
@@ -3827,7 +4365,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1728",
@@ -3849,7 +4388,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1734",
@@ -3871,7 +4411,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1740",
@@ -3893,7 +4434,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1746",
@@ -3915,7 +4457,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1752",
@@ -3937,7 +4480,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1758",
@@ -3959,7 +4503,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1764",
@@ -3981,7 +4526,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1770",
@@ -4003,7 +4549,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1776",
@@ -4025,7 +4572,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1782",
@@ -4047,7 +4595,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1788",
@@ -4069,7 +4618,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1794",
@@ -4091,7 +4641,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1800",
@@ -4113,7 +4664,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1806",
@@ -4135,7 +4687,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1813",
@@ -4157,7 +4710,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1819",
@@ -4179,7 +4733,8 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person"
     },
     {
       "id": "2002:1826",
@@ -4201,7 +4756,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "police"
     },
     {
       "id": "2002:1832",
@@ -4223,7 +4780,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "police"
     },
     {
       "id": "2002:1838",
@@ -4245,7 +4804,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "police"
     },
     {
       "id": "2002:1845",
@@ -4267,7 +4828,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "doctor"
     },
     {
       "id": "2002:1851",
@@ -4289,7 +4852,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "doctor"
     },
     {
       "id": "2002:1858",
@@ -4311,7 +4876,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "firefighter"
     },
     {
       "id": "2002:1864",
@@ -4333,7 +4900,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "person",
+      "subject": "firefighter"
     },
     {
       "id": "2002:1871",
@@ -4355,7 +4924,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "astronaut"
     },
     {
       "id": "2002:1877",
@@ -4377,7 +4948,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "astronaut"
     },
     {
       "id": "2002:1883",
@@ -4399,7 +4972,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "astronaut"
     },
     {
       "id": "2002:1889",
@@ -4421,7 +4996,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "astronaut"
     },
     {
       "id": "2002:1896",
@@ -4443,7 +5020,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1903",
@@ -4463,7 +5042,9 @@
       "render_sizes": [
         1024,
         512
-      ]
+      ],
+      "kind": "character",
+      "subject": "royal"
     },
     {
       "id": "2002:1907",
@@ -4485,7 +5066,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "royal"
     },
     {
       "id": "2002:1913",
@@ -4507,7 +5090,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "royal"
     },
     {
       "id": "2002:1919",
@@ -4529,7 +5114,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "royal"
     },
     {
       "id": "2002:1926",
@@ -4551,7 +5138,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "royal"
     },
     {
       "id": "2002:1933",
@@ -4573,7 +5162,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1939",
@@ -4595,7 +5186,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1945",
@@ -4617,7 +5210,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1952",
@@ -4639,7 +5234,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1958",
@@ -4661,7 +5258,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1964",
@@ -4683,7 +5282,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1970",
@@ -4705,7 +5306,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "animal",
+      "subject": "cat"
     },
     {
       "id": "2002:1977",
@@ -4727,7 +5330,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "will-smith"
     },
     {
       "id": "2002:1984",
@@ -4749,7 +5354,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "tom-cruise"
     },
     {
       "id": "2002:1991",
@@ -4771,7 +5378,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "batman"
     },
     {
       "id": "2002:1998",
@@ -4793,7 +5402,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "mask"
     },
     {
       "id": "2002:2005",
@@ -4815,7 +5426,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "james-mcavoy"
     },
     {
       "id": "2002:2012",
@@ -4837,7 +5450,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "spiderman"
     },
     {
       "id": "2002:2019",
@@ -4859,7 +5474,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "deadpool"
     },
     {
       "id": "2002:2026",
@@ -4881,7 +5498,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "agent-47"
     },
     {
       "id": "2002:2033",
@@ -4903,7 +5522,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "tyrion-lannister"
     },
     {
       "id": "2002:2040",
@@ -4925,7 +5546,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "lama"
     },
     {
       "id": "2002:2047",
@@ -4947,7 +5570,9 @@
         1024,
         512,
         256
-      ]
+      ],
+      "kind": "character",
+      "subject": "subzero"
     }
   ]
 }
