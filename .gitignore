@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local dev
+.DS_Store
+*.log
+/_sample/
+/.trash/
+
+# Working manifests (committed: manifest.json only)
+/avatars.json
+/avatars_with_fills.json
+
+# Secrets (just in case)
+.env
+*.token
