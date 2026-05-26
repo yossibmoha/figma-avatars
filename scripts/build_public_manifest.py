@@ -24,6 +24,12 @@ def main(fills_path: str, out_path: str) -> None:
     if shape_kinds_path.exists():
         shape_kinds = json.loads(shape_kinds_path.read_text()).get("kinds", {})
 
+    # Per-slug display names (a friendly label like "Aisha" / "Marmalade").
+    names_path = Path(__file__).parent / "display_names.json"
+    display_names = {}
+    if names_path.exists():
+        display_names = json.loads(names_path.read_text()).get("names", {})
+
     # Collapse size-variants: many Figma symbols (e.g. Male Option=1 at 1024/512/256)
     # share an imageRef and slug, so they map to one file on disk. Merge them
     # into one manifest entry that lists every available render_size.
@@ -100,6 +106,11 @@ def main(fills_path: str, out_path: str) -> None:
             elif cat == "characters":
                 entry["kind"] = "character"
                 entry["subject"] = entry["group_slug"]
+
+        # Per-slug friendly display name (fallback: title-cased slug).
+        entry["display_name"] = display_names.get(
+            entry["slug"], entry["slug"].replace("-", " ").title()
+        )
 
         # Drop nulls so consumers can `if (a.path_png)` safely
         entry = {k: v for k, v in entry.items() if v is not None}

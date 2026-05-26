@@ -32,6 +32,14 @@
   .cell:hover { transform: scale(1.04); border-color: #aaa; }
   .cell.selected { border-color: #111; box-shadow: 0 0 0 2px #111; }
   .cell img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cell figcaption {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 2px 4px; font-size: 11px; line-height: 1.2;
+    background: rgba(0,0,0,.55); color: #fff;
+    text-align: center; pointer-events: none;
+    opacity: 0; transition: opacity .15s;
+  }
+  .cell:hover figcaption, .cell.selected figcaption { opacity: 1; }
   .selected-info {
     margin-top: 24px; padding: 12px; background: #fff; border: 1px solid #eee;
     border-radius: 8px; font-family: ui-monospace, monospace; font-size: 12px;
@@ -75,19 +83,23 @@ function render() {
   for (const a of subset) {
     const btn = document.createElement("button");
     btn.className = "cell" + (selected?.id === a.id ? " selected" : "");
-    btn.title = a.slug;
+    btn.title = `${a.display_name} · ${a.slug}`;
+    btn.style.position = "relative";
     const img = document.createElement("img");
     img.src = `../${a.path_png}`;
-    img.alt = a.slug;
+    img.alt = a.display_name ?? a.slug;
     img.loading = "lazy";
     if (activeGroup === "circle" || activeGroup === "square") {
       img.style.borderRadius = activeGroup === "circle" ? "50%" : "0";
     }
     btn.appendChild(img);
+    const cap = document.createElement("figcaption");
+    cap.textContent = a.display_name ?? a.slug;
+    btn.appendChild(cap);
     btn.onclick = () => {
       selected = a;
       infoEl.textContent = JSON.stringify(
-        { slug: a.slug, id: a.id, group: a.group, path_png: a.path_png },
+        { display_name: a.display_name, slug: a.slug, id: a.id, group: a.group, kind: a.kind, subject: a.subject, path_png: a.path_png },
         null, 2
       );
       render();

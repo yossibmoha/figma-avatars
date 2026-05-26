@@ -6,6 +6,7 @@ A drop-in set of avatars exported from the [Avatars Figma file](https://www.figm
 - **PNG** (artist source, typically 1024×1024 or 500×500) and a thin **SVG** wrapper for each
 - Categorized by **shapes** (circle / square / pop-out), **people**, **profession**, **themed**, and **characters**
 - Every avatar tagged with a **`kind`** (`person` / `animal` / `character`) and, where applicable, a **`subject`** (`cat`, `dog`, `bird`, `astronaut`, `police`, etc.)
+- Each avatar has a friendly **`display_name`** (`Aisha`, `Marmalade`, `Officer Sofia`, `Batman`, …) for use in your UI
 - Machine-readable [`manifest.json`](./manifest.json) maps every avatar to its file path, dimensions, Figma node IDs, and available render sizes
 
 ## What's actually in the shape groups
@@ -28,7 +29,12 @@ const cats = manifest.avatars.filter(a => a.subject === "cat");
 
 // every animal avatar regardless of group
 const animals = manifest.avatars.filter(a => a.kind === "animal");
+
+// look up a specific character by friendly name
+const aisha = manifest.avatars.find(a => a.display_name === "Aisha");
 ```
+
+Each avatar has a `display_name` for UI labels. The shape avatars share names across Pop-out/Square/Circle (same identity in each frame): `Maya`, `Nia`, `Ethan`, `Aisha`, `Finn`, … through to the animals — `Marmalade` (orange cat), `Professor` (dog with glasses), `Specs`, `Bjorn` (goat), `Pip` (bird), `Buddy`, `Shadow`, `Tigger`, `Cloud` (sheep), `Talon` (eagle), `Rocky` (rooster). Themed and profession sets get role-fitting names (`Nova`, `Cosmo`, `Orion`, `Vega` for the astronauts; `Officer Sofia`, `Dr. Reed`, `Hank` the firefighter; `Whiskers`, `Mittens`, `Felix` for the dressed-up cats; `Midas` for the gold guy). Edit [`scripts/display_names.json`](./scripts/display_names.json) and rerun `build_public_manifest.py` to change any of them.
 
 ## Folder layout
 
